@@ -53,6 +53,7 @@ func main() {
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "head: cannot open %s: %v\n", fileName, err)
 			isErr = true
+			continue
 		}
 
 		printContents(fileContents, *numberOfLines)
